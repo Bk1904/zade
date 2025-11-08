@@ -1,0 +1,7 @@
+x=c(15,90,31,25,95,27)
+print("original vectors:")
+print(x)
+print("sort in ascending order:")
+print(sort(x))
+print("sort in descending order:")
+print(sort(x,decreasing=TRUE))
